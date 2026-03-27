@@ -1,0 +1,23 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints
+models_saved/*.pt
+
+# Test cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Generated data
+data/*.csv

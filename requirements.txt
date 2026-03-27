@@ -1,0 +1,35 @@
+# Web / API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+httpx>=0.27.0          # for Streamlit → FastAPI calls
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+alembic>=1.13.0
+
+# AI / ML
+torch>=2.3.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0    # train/test split, metrics
+
+# Config / env
+python-dotenv>=1.0.1
+
+# Scheduling
+apscheduler>=3.10.4
+
+# Utilities
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-multipart>=0.0.9  # FastAPI form data
+
+# Testing
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+httpx>=0.27.0            # async test client for FastAPI
